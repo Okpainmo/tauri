@@ -15,4 +15,4 @@ module.exports = {
   transform: {
     '\\.toml$': 'jest-transform-toml'
   }
-}
+};

@@ -1,6 +1,9 @@
 import { defineConfig } from "vite";
 import { svelte } from "@sveltejs/vite-plugin-svelte";
 import { internalIpV4Sync } from 'internal-ip'
+import { createRequire } from 'module';
+
+const require = createRequire(import.meta.url);
 
 const mobile = !!/android|ios/.exec(process.env.TAURI_ENV_PLATFORM);
 
@@ -22,4 +25,4 @@ export default defineConfig({
       port: 1421
     } : undefined,
   },
-})
+});
