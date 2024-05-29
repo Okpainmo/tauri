@@ -55,7 +55,6 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 
 /.vs
 .DS_Store
@@ -64,7 +63,6 @@ typings/
 .idea
 debug.log
 package-lock.json
-.vscode/settings.json
 */.vscode/
 proptest-regressions/
 TODO.md
@@ -87,3 +85,7 @@ test_video.mp4
 # old cli directories
 /tooling/cli.js
 /tooling/cli.rs
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
