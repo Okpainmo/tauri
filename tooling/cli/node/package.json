@@ -57,8 +57,8 @@
   },
   "scripts": {
     "artifacts": "napi artifacts",
-    "build:release": "node init && cross-env TARGET=node napi build --platform --profile release-size-optimized",
-    "build": "node init && cross-env TARGET=node napi build --platform",
+    "build:release": "node initiate && cross-env TARGET=node napi build --platform --profile release-size-optimized",
+    "build": "node initiate && cross-env TARGET=node napi build --platform",
     "prepublishOnly": "napi prepublish -t npm --gh-release-id $RELEASE_ID",
     "prepack": "cp ../schema.json .",
     "test": "jest --runInBand --forceExit --no-cache",
