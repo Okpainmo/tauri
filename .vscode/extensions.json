@@ -1,7 +1,7 @@
 {
-  "recommendations": [
-    "ms-vscode-remote.vscode-remote-extensionpack",
-    "EditorConfig.EditorConfig",
-    "esbenp.prettier-vscode"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
